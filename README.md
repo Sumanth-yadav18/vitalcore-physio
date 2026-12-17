@@ -4,7 +4,7 @@ A responsive, patient-focused web application for a physiotherapy and rehabilita
 
 ## Live Demo & Repository
 
-- **Live Website:** `[Paste your Vercel URL here after deployment]`
+- **Live Website:** https://vitalcore-physio.vercel.app
 - **GitHub Repository:** `https://github.com/Sumanth-yadav18/vitalcore-physio`
 
 ## Pages & Features
